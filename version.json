@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
-    "installer_url": "https://github.com/waynelee9511cloud/epro-monitor-update/releases/download/v1.0.0/ePRO_Monitor_Setup_v1.0.exe",
-    "changelog": "這是初始版本"
+    "version": "1.0.1",
+    "installer_url": "https://github.com/waynelee9511cloud/epro-monitor-update/releases/download/v1.0.1/ePRO_Check_Setup_v1.0.1.exe",
+    "changelog": "1. 問券中停止標準若有找到指定欄位(例: EOS)則使用，若無找到則會套用分析基準日\n2. 更新欄位名稱讓其更直觀顯示問券規則的開始與停止標準"
 }
